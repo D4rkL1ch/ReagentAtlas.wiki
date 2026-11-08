@@ -34,4 +34,6 @@ See [[Settings and Commands]] for every option, and the [[FAQ]] if something doe
 
 See [[Development]] for building the recipe data, running the tests and contributing.
 
+Project page: [d4rkl1ch.github.io/ReagentAtlas](https://d4rkl1ch.github.io/ReagentAtlas/)
+
 Reagent Atlas is free software under the [GNU GPL v3.0](https://github.com/D4rkL1ch/ReagentAtlas/blob/main/LICENSE).

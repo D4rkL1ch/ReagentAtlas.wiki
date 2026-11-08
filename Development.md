@@ -25,7 +25,7 @@ Everything needed to work on Reagent Atlas is in the [repository](https://github
 | `Modules/` | Inventory, professions, pricing, valuation, sources, tracking, tooltip, bag markers, loot alerts |
 | `UI/` | Browser, Crafting tab, tracking window, loot notice, settings, minimap button |
 | `tools/` | Data builder, deploy script, tests. Not shipped. |
-| `docs/` | Icon and UI design mockup. Not shipped. |
+| `docs/` | Project landing page (GitHub Pages) and icon. Not shipped. |
 
 ## Code rules
 
