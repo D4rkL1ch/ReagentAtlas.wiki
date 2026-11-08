@@ -65,6 +65,20 @@ Rebuild on every client build. The addon warns players once when its data build 
 
 See `SPEC.md` → *Data sourcing* and *Value tier & Auctionator* for the details and the scoring weights.
 
+## Releases
+
+Releases are built by GitHub Actions with the [BigWigs packager](https://github.com/BigWigsMods/packager). Push a tag and it builds the zip, publishes a GitHub release and uploads it to Wago:
+
+```powershell
+git tag 0.2.0
+git push origin 0.2.0
+```
+
+- A tag containing `alpha` or `beta` (e.g. `0.2.0-beta1`) is released as alpha or beta.
+- The TOC's `## Version: @project-version@` is filled in from the tag. A copy deployed straight from the repo reports itself as a development copy.
+- `.pkgmeta` lists what stays out of the zip. Keep it in step with `tools/deploy.ps1`. `LICENSE` must always ship.
+- The changelog is built from the commit messages since the previous tag.
+
 ## Contributing
 
 Issues and pull requests are welcome. Please:

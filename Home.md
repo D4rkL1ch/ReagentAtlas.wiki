@@ -6,7 +6,7 @@ A World of Warcraft: **Forever** addon that tells you whether the stuff you pick
 
 Hover any item and Reagent Atlas tells you which recipes use it, which of your characters can craft them, how valuable it probably is, and how many you own across all your characters.
 
-> **Status: pre-alpha.** Reagent Atlas targets the WoW Forever client 1.60.x. Things change quickly, and some details still need confirming in the live game. Report problems on the [issue tracker](https://github.com/D4rkL1ch/ReagentAtlas/issues).
+> Reagent Atlas runs on the WoW Forever client 1.60.x. **[Download it on Wago](https://addons.wago.io/addons/b6mzZzKP)** (also in WowUp) or from the [GitHub releases](https://github.com/D4rkL1ch/ReagentAtlas/releases). Report problems on the [issue tracker](https://github.com/D4rkL1ch/ReagentAtlas/issues).
 
 ## What it does
 
