@@ -10,6 +10,7 @@
 - [[Reagent Browser]]
 - [[Tracking List]]
 - [[Loot Alerts]]
+- [[Loot Map]]
 - [[Bag Markers]]
 - [[Recipe Sources]]
 - [[Settings and Commands]]

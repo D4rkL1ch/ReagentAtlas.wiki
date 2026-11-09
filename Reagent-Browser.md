@@ -24,8 +24,10 @@ Every reagent in the game, sorted by [value tier](Value-Tiers), then score, then
 - Tier, AH price (with Auctionator) and vendor price.
 - How many you own, how many recipes use it, and how many of those your characters can craft.
 - Where your items are, per character.
+- **Looted at**: where you looted it and what from, from the [[Loot Map]].
 - Every recipe that uses it, marked by who knows it, and where to get the ones nobody knows (see [[Recipe Sources]]).
 - **Track** adds it to the [[Tracking List]]; **+** on a recipe row tracks that recipe.
+- **Map** opens the world map on the zone where you looted it most (not in combat). Selecting a reagent also shows it on the [[Loot Map]].
 
 Clicking a recipe row opens it on the Crafting tab.
 

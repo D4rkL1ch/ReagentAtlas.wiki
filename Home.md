@@ -17,6 +17,7 @@ Hover any item and Reagent Atlas tells you which recipes use it, which of your c
 | [[Reagent Browser]] | `/ratlas`: every reagent and every recipe in the game, with filters, a "safe to sell" view and crafting profit. |
 | [[Tracking List]] | Follow recipes and reagents, set goals, get an alert when you have enough, and a shopping list for everything you track. |
 | [[Loot Alerts]] | A notice and a sound when you loot a recipe one of your characters could learn, or a valuable reagent. |
+| [[Loot Map]] | Where you looted each reagent and what dropped it, as pins on the world map and minimap. |
 | [[Bag Markers]] | Small colored pips on valuable items in your bags. Works with ElvUI. |
 | [[Recipe Sources]] | Where to get a recipe you don't know yet, and how reliable that information is. |
 

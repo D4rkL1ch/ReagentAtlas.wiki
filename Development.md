@@ -22,8 +22,8 @@ Everything needed to work on Reagent Atlas is in the [repository](https://github
 | `ReagentAtlas.toc` | Interface version, SavedVariables, load order: Data → Core → Modules → UI |
 | `Core.lua` | Namespace, events, module registry, slash command, saved data |
 | `Data/` | **Generated** recipe, reagent and source tables. Don't edit by hand. |
-| `Modules/` | Inventory, professions, pricing, valuation, sources, tracking, tooltip, bag markers, loot alerts |
-| `UI/` | Browser, Crafting tab, tracking window, loot notice, settings, minimap button |
+| `Modules/` | Inventory, professions, pricing, valuation, sources, tracking, tooltip, bag markers, loot alerts, loot map |
+| `UI/` | Browser, Crafting tab, tracking window, loot notice, world map and minimap pins, settings, minimap button |
 | `tools/` | Data builder, deploy script, tests. Not shipped. |
 | `docs/` | Project landing page (GitHub Pages) and icon. Not shipped. |
 

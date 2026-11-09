@@ -24,8 +24,10 @@ Any of these, except in combat:
 | **Tracking list sound** | On | Plays a sound when a [[Tracking List]] goal is met. |
 | **Loot alerts** | On | Shows [[Loot Alerts]]. |
 | **Loot alert sound** | On | Plays a sound with loot alerts. |
+| **Record loot locations** | On | Remembers where you loot reagents and recipe items for the [[Loot Map]]. |
 | **Minimum tier for markers** | Valuable | Bag items below this tier get no pip. |
 | **Minimum tier for loot alerts** | Keep! | Looted reagents below this tier don't alert. |
+| **World map shows** | Tracked and selected | Which [[Loot Map]] spots show on the world map and minimap: nothing, tracked and selected reagents, or everything looted. |
 
 ### Status & characters
 
@@ -55,5 +57,5 @@ Drag the icon to move it around the minimap. The same clicks work on the entry u
 | `/ratlas version` | Print the version, recipe data build and price source. |
 | `/ratlas forget Name-Realm` | Remove a deleted character's data. Case-sensitive, e.g. `Thrall-Stormrage`. |
 | `/ratlas diff` | List learned recipes missing from the recipe data (profession windows opened this session). |
-| `/ratlas lootdebug` | Until you reload, print every loot message and why it did or didn't [alert](Loot-Alerts). |
+| `/ratlas lootdebug` | Until you reload, print every loot message and why it did or didn't [alert](Loot-Alerts), plus what the [[Loot Map]] recorded and each map refresh. |
 | `/ratlas help` | List the commands. |
